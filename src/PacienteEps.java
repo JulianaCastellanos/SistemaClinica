@@ -26,19 +26,20 @@ public class PacienteEps extends Paciente{
     }
 
     public double calcularCostoFinal(){
+
         double costoFinal=0;
 
         if (costoConsulta < 80000){
-            costoFinal = costoConsulta*(20/100);
+            costoFinal = costoConsulta*(20/100.0);
         } else if (costoConsulta >= 80000 && costoConsulta < 300000) {
-            costoFinal = costoConsulta*(25/100);
+            costoFinal = costoConsulta*(25/100.0);
         } else {
-            costoFinal = costoConsulta*(30/100);
+            costoFinal = costoConsulta*(30/100.0);
         }
 
         boolean costosa = esConsultaCostosa();
         if (costosa == true){
-            costoConsulta = aplicarDescuento(5);
+            costoFinal = aplicarDescuento(5);
         }
         return costoFinal;
     }

@@ -54,14 +54,12 @@ public class Paciente {
 
     public double aplicarDescuento(double porcentaje){
         double calcularDescuento = costoConsulta*(porcentaje/100);
-        costoConsulta -= calcularDescuento;
-        return costoConsulta;
+        return costoConsulta - calcularDescuento;
     }
 
     public double aplicarRecargo(double porcentaje){
         double calcularRecargo = costoConsulta*(porcentaje/100);
-        costoConsulta += calcularRecargo;
-        return costoConsulta;
+        return costoConsulta + calcularRecargo;
     }
 
     public boolean esConsultaCostosa(){
